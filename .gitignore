@@ -1,0 +1,14 @@
+# VM disks and installers
+*.iso
+*.qcow2
+*.vhd
+*.vhdx
+*.img
+
+# Secrets
+*.pfx
+*.key
+*.env
+*secret*
+*password*.txt
+autounattend.xml
