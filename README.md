@@ -25,5 +25,5 @@ graph TD
 - [x] 5. Least privilege
 - [x] 6. Storage and file shares
 - [x] 7. Group Policy
-- [ ] 8. Backup and restore
+- [x] 8. Backup and restore
 - [ ] 9. Health check and polish
