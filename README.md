@@ -21,7 +21,7 @@ graph TD
 - [x] 1. Virtualization
 - [x] 2. Active Directory and DNS
 - [x] 3. DHCP
-- [ ] 4. Users and groups with PowerShell
+- [x] 4. Users and groups with PowerShell
 - [ ] 5. Least privilege
 - [ ] 6. Storage and file shares
 - [ ] 7. Group Policy
