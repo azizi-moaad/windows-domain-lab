@@ -26,4 +26,4 @@ graph TD
 - [x] 6. Storage and file shares
 - [x] 7. Group Policy
 - [x] 8. Backup and restore
-- [ ] 9. Health check and polish
+- [x] 9. Health check and polish
