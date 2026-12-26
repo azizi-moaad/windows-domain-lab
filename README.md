@@ -23,7 +23,7 @@ graph TD
 - [x] 3. DHCP
 - [x] 4. Users and groups with PowerShell
 - [x] 5. Least privilege
-- [ ] 6. Storage and file shares
+- [x] 6. Storage and file shares
 - [ ] 7. Group Policy
 - [ ] 8. Backup and restore
 - [ ] 9. Health check and polish
