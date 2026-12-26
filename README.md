@@ -24,6 +24,6 @@ graph TD
 - [x] 4. Users and groups with PowerShell
 - [x] 5. Least privilege
 - [x] 6. Storage and file shares
-- [ ] 7. Group Policy
+- [x] 7. Group Policy
 - [ ] 8. Backup and restore
 - [ ] 9. Health check and polish
