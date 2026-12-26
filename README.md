@@ -19,7 +19,7 @@ graph TD
 
 - [x] 0. Design and repo setup
 - [x] 1. Virtualization
-- [ ] 2. Active Directory and DNS
+- [x] 2. Active Directory and DNS
 - [ ] 3. DHCP
 - [ ] 4. Users and groups with PowerShell
 - [ ] 5. Least privilege
