@@ -22,7 +22,7 @@ graph TD
 - [x] 2. Active Directory and DNS
 - [x] 3. DHCP
 - [x] 4. Users and groups with PowerShell
-- [ ] 5. Least privilege
+- [x] 5. Least privilege
 - [ ] 6. Storage and file shares
 - [ ] 7. Group Policy
 - [ ] 8. Backup and restore
