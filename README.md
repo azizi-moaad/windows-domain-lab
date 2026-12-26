@@ -18,7 +18,7 @@ graph TD
 ## Progress
 
 - [x] 0. Design and repo setup
-- [ ] 1. Virtualization
+- [x] 1. Virtualization
 - [ ] 2. Active Directory and DNS
 - [ ] 3. DHCP
 - [ ] 4. Users and groups with PowerShell
