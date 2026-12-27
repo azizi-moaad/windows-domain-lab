@@ -28,11 +28,12 @@ graph TD
 | `03-offboard.ps1` | DC01 | Disables and moves an account |
 | `04-groups.ps1` | DC01 | Creates domain local groups |
 | `05-shares.ps1` | FS01 | Creates shares, permissions and quotas |
-| `06-gpo.ps1` | DC01 | Creates and links the GPOs |
+| `06-gpo.ps1` | DC01 | Creates and links the GPOs ([drive mappings are added by hand](runbooks/drive-maps.md)) |
 | `07-health.ps1` | DC01 | Health report |
 
 ## Documentation
 [Design](docs/00-design.md) · [Troubleshooting](docs/troubleshooting.md) ·
+[Drive mappings](runbooks/drive-maps.md) ·
 [Restore a file](runbooks/restore-file.md) · [Restore a user](runbooks/restore-user.md)
 
 ## Limitations
